@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EngineeringSystemPOC.Api/EngineeringSystemPOC.Api.csproj" />
+  <Project Path="EngineeringSystemPOC.Core/EngineeringSystemPOC.Core.csproj" />
+  <Project Path="EngineeringSystemPOC.Infrastructure/EngineeringSystemPOC.Infrastructure.csproj" />
+  <Project Path="EngineeringSystemPOC.Tests/EngineeringSystemPOC.Tests.csproj" />
+</Solution>

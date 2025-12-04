@@ -1,0 +1,6 @@
+@EngineeringSystemPOC.Api_HostAddress = http://localhost:5276
+
+GET {{EngineeringSystemPOC.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
